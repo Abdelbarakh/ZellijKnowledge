@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/License-MIT-146659" alt="MIT">
 </p>
 
-ZellijKnowledge is the second project in the Zellij open-source research portfolio. It converts text-based PDFs into searchable passages with precise page references. The mascot is inspired by Moroccan geometric zellij.
+ZellijKnowledge is an open-source PDF knowledge base that converts text-based documents into searchable passages with precise page references.
 
 ## Why?
 
@@ -82,7 +82,7 @@ zellijknowledge/
 │   ├── service.py          # Ingestion and index lifecycle
 │   └── demo.py             # Synthetic PDFs
 ├── tests/                  # PDF, retrieval and UI regression tests
-├── assets/                 # Original mascot and screenshots
+├── assets/                 # Project logo
 ├── docs/                   # Architecture, threat model and evaluation
 ├── .github/workflows/      # Automated tests
 ├── .streamlit/             # UI configuration
