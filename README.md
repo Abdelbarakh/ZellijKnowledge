@@ -33,6 +33,16 @@ The default mode is TF-IDF keyword ranking. MiniLM is an optional semantic mode;
 - Remove individual documents, clear collections, inspect document and passage counts.
 - Mobile-oriented Streamlit UI, synthetic examples, retrieval benchmark and CI.
 
+## Screenshots
+
+### Desktop
+
+![ZellijKnowledge desktop dashboard](assets/dashboard.png)
+
+### Mobile
+
+<p align="center"><img src="assets/mobile.png" width="300" alt="ZellijKnowledge mobile dashboard"></p>
+
 ## Architecture
 
 ```mermaid
@@ -78,7 +88,7 @@ zellijknowledge/
 │   ├── service.py          # Ingestion and index lifecycle
 │   └── demo.py             # Synthetic PDFs
 ├── tests/                  # PDF, retrieval and UI regression tests
-├── assets/                 # Project logo
+├── assets/                 # Project logo and screenshots
 ├── docs/                   # Architecture, threat model and evaluation
 ├── .github/workflows/      # Automated tests
 ├── .streamlit/             # UI configuration
