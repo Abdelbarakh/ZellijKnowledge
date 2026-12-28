@@ -7,7 +7,22 @@ gatherUsageStats = false
 
 [theme]
 base = "light"
+baseRadius = "0.75rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+
+[theme.light]
 primaryColor = "#146659"
-backgroundColor = "#F5F8F7"
-secondaryBackgroundColor = "#E8F0EC"
-textColor = "#132D32"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#E8F2EF"
+textColor = "#17323A"
+borderColor = "#D2E0DC"
+linkColor = "#146659"
+
+[theme.dark]
+primaryColor = "#34D399"
+backgroundColor = "#0C1722"
+secondaryBackgroundColor = "#162A36"
+textColor = "#E7F5F1"
+borderColor = "#314956"
+linkColor = "#6EE7B7"

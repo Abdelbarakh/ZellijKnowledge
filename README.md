@@ -31,7 +31,11 @@ The default mode is TF-IDF keyword ranking. MiniLM is an optional semantic mode;
 - Exact vector cosine search for a small bounded corpus without a vector database service.
 - Per-browser-session, in-memory SQLite knowledge base; local CLI supports persistent SQLite.
 - Remove individual documents, clear collections, inspect document and passage counts.
-- Mobile-oriented Streamlit UI, synthetic examples, retrieval benchmark and CI.
+- Responsive Streamlit dashboard with custom light and dark themes, synthetic examples, retrieval benchmark and CI.
+
+## Appearance
+
+Choose **System**, **Light**, or **Dark** in the app’s top-right menu (⋮). Both custom palettes preserve the same layout and functionality.
 
 ## Screenshots
 

@@ -16,7 +16,15 @@ LOGO = ROOT / "assets" / "logo.png"
 st.set_page_config(page_title="ZellijKnowledge | PDF knowledge base", page_icon=str(LOGO) if LOGO.exists() else "📚", layout="wide")
 st.markdown("""
 <style>
-.block-container {max-width:1080px;padding-top:2rem;padding-bottom:3rem}
+.block-container {max-width:1260px;padding-top:2rem;padding-bottom:3rem}
+.st-key-metrics [data-testid="stMetric"] {min-width:0}
+@media (max-width:640px) {
+  .block-container {padding-top:1.75rem}
+  .st-key-metrics [data-testid="stHorizontalBlock"] {flex-wrap:nowrap;gap:.45rem}
+  .st-key-metrics [data-testid="stColumn"] {min-width:0;flex:1 1 0;width:0!important}
+  .st-key-metrics [data-testid="stMetric"] {padding:.6rem;min-width:0}
+  .st-key-metrics [data-testid="stMetricValue"] {font-size:1.4rem}
+}
 h1,h2,h3 {letter-spacing:-.03em}
 [data-testid="stText"] {white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
@@ -40,15 +48,17 @@ else:
     st.title("ZellijKnowledge")
     st.caption("PDFs → searchable knowledge, with page-level evidence.")
 
-st.info("Session-only knowledge base. On a hosted demo, use sample PDFs, not private or confidential documents.")
+st.caption("Session-only storage · Do not upload confidential files to a public or untrusted host.")
 for level, message in st.session_state.pop("notices", []):
     getattr(st, level)(message)
 docs, pages, chunks = kb.repository.stats()
-for col, label, value in zip(st.columns(3), ["Documents", "Pages", "Passages"], [docs, pages, chunks]):
-    col.metric(label, value, border=True)
+with st.container(key="metrics"):
+    for col, label, value in zip(st.columns(3), ["Documents", "Pages", "Passages"], [docs, pages, chunks]):
+        col.metric(label, value, border=True)
+library, search = st.columns([5, 7], gap="medium")
 
-with st.container(border=True):
-    st.subheader("Build your knowledge base")
+with library.container(border=True):
+    st.subheader("Knowledge base")
     if not UPLOADS_ENABLED:
         st.caption("Demo mode: load sample documents. Enable uploads only in a trusted deployment.")
     files = st.file_uploader("Upload text-based PDFs", type=["pdf"], accept_multiple_files=True, disabled=not UPLOADS_ENABLED,
@@ -79,7 +89,7 @@ with st.container(border=True):
         st.session_state.pop("results", None)
         st.rerun()
 
-with st.container(border=True):
+with search.container(border=True):
     st.subheader("Search documents")
     if st.session_state.encoder is None:
         st.caption("Keyword ranking · TF-IDF. Enable MiniLM for meaning-based similarity (first use downloads a public model).")
@@ -124,7 +134,7 @@ with st.container(border=True):
                 st.caption(f"Similarity: {hit.score:.3f} (not a probability)")
                 st.text(hit.passage.text)
 
-with st.expander("Manage indexed documents"):
+with library.expander("Manage indexed documents"):
     for digest, name, count in kb.repository.documents():
         left, right = st.columns([4, 1], vertical_alignment="center")
         left.text(f"{name} · {count} pages")
