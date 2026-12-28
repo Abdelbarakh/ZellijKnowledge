@@ -1,0 +1,17 @@
+{
+  "mode": "MiniLM",
+  "queries": 6,
+  "recall_at_1": 0.8333333333333334,
+  "recall_at_3": 0.8333333333333334,
+  "mrr_at_3": 0.8333333333333334,
+  "total_ms_including_index_build": 69.33,
+  "ranks": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "limitation": "Six synthetic queries, not independent production evaluation."
+}

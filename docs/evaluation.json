@@ -1,0 +1,17 @@
+{
+  "mode": "TF-IDF",
+  "queries": 6,
+  "recall_at_1": 1.0,
+  "recall_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "total_ms_including_index_build": 5.0,
+  "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "limitation": "Six synthetic queries, not independent production evaluation."
+}
