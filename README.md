@@ -33,10 +33,6 @@ The default mode is TF-IDF keyword ranking. MiniLM is an optional semantic mode;
 - Remove individual documents, clear collections, inspect document and passage counts.
 - Mobile-oriented Streamlit UI, synthetic examples, retrieval benchmark and CI.
 
-## Browser previews
-
-The [Demo browser screenshots workflow](https://github.com/Abdelbarakh/ZellijKnowledge/actions/workflows/screenshots.yml) captures desktop and phone-size screenshots from the actual app using synthetic demo data. Successful runs expose the screenshots as a downloadable artifact.
-
 ## Architecture
 
 ```mermaid
