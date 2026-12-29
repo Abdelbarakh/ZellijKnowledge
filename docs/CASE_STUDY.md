@@ -82,3 +82,17 @@ Larger independent evaluation, OCR, PDF sandboxing, hybrid ranking and authentic
 ![Existing application capture from project repository; synthetic/demo data](../assets/dashboard.png)
 
 Existing application capture from the repository. It may show the full local edition rather than the separate browser implementation; it is not production evidence.
+
+
+## Portfolio QA snapshot — 29 December 2026
+
+Reviewed commit [`9366a29525bc`](https://github.com/Abdelbarakh/ZellijKnowledge/commit/9366a29525bc465dd744c29466fc4174b0f42161). These are observed workflow outcomes for that commit, not a guarantee of current or production reliability.
+
+- [Engineering quality](https://github.com/Abdelbarakh/ZellijKnowledge/actions/runs/52546172952): **failure**.
+- [Tests](https://github.com/Abdelbarakh/ZellijKnowledge/actions/runs/52546172946): **success**.
+- [Demo browser screenshots](https://github.com/Abdelbarakh/ZellijKnowledge/actions/runs/52546172864): **success**.
+- [Publish project showcase](https://github.com/Abdelbarakh/ZellijKnowledge/actions/runs/52546172867): **failure**.
+
+The coverage/test jobs passed, but the dependency audit reported one known vulnerability in one package. The audit remains a failing gate; package identity and fixed version must be verified before remediation.
+
+[Portfolio case study](https://abdelbarakh.github.io/case-studies/zellijknowledge/) · [Engineering checks](ENGINEERING.md) · [Current Actions](https://github.com/Abdelbarakh/ZellijKnowledge/actions)
