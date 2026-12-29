@@ -10,6 +10,10 @@
 
 ZellijKnowledge is an open-source PDF knowledge base that converts text-based documents into searchable passages with precise page references.
 
+
+**Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijKnowledge/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijKnowledge/issues)
+
+
 ## Why?
 
 Document collections often contain answers hidden across hundreds of pages. ZellijKnowledge extracts bounded chunks, ranks passages, and returns their source document and page instead of inventing an answer. No paid LLM API, GPU or generated answer is required.
@@ -152,3 +156,7 @@ No OCR, no LLM answer generation, no user authentication, no production sandbox 
 ## License
 
 MIT for this repository's original code. Third-party dependencies and model weights have their own licenses; review them before redistribution or deployment.
+
+## Website
+
+[Public project showcase](https://abdelbarakh.github.io/ZellijKnowledge/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.
