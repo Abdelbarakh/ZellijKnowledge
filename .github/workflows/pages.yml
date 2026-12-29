@@ -33,7 +33,7 @@ jobs:
           cp site/sitemap.xml _site/sitemap.xml
           cp --parents assets/logo.png assets/dashboard.png assets/mobile.png _site
           test -s _site/index.html
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - uses: actions/deploy-pages@v4
