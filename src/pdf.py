@@ -2,7 +2,7 @@
 from hashlib import sha256
 from pathlib import PurePosixPath
 
-import fitz
+import pymupdf as fitz
 
 from .models import Chunk, Document
 

@@ -1,5 +1,5 @@
 """Synthetic documents generated in memory; no personal data."""
-import fitz
+import pymupdf as fitz
 
 DEMO = {
     "Factory quality handbook.pdf": (
