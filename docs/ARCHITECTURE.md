@@ -9,3 +9,13 @@
 - **Non-goals:** OCR, multimodal parsing, generated answers, authentication or multi-tenant production deployment.
 
 Future: larger evaluation, OCR, better chunk tokenization, hybrid ranking, stronger PDF isolation and authenticated storage.
+
+## Data flow
+
+```mermaid
+flowchart LR
+  A[Demo PDF or authorized input] --> B[Bounded text extraction]
+  B --> C[Local chunk repository]
+  C --> D[TF-IDF or optional MiniLM]
+  D --> E[Ranked evidence with page]
+```
