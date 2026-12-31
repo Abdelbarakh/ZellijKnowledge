@@ -24,6 +24,10 @@ ZellijKnowledge is an open-source PDF knowledge base that converts text-based do
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/ZellijKnowledge/)** · [Share feedback](https://github.com/Abdelbarakh/ZellijKnowledge/issues)
 
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Engineering quality](docs/ENGINEERING.md) · [Architecture & data flow](docs/ARCHITECTURE.md) · [Inline workflow diagram](#architecture) · [Engineering case study](docs/CASE_STUDY.md) · [Threat model](docs/THREAT_MODEL.md) · [CI & build status](https://github.com/Abdelbarakh/ZellijKnowledge/actions) · [Tests & verification](#testing-and-evaluation)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
